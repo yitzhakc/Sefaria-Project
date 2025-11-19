@@ -20,7 +20,7 @@ django-redis==4.11.*
 django-structlog==1.6.2
 django-user-agents==0.4.0
 django-webpack-loader==1.4.1
-django==1.11.*
+django==2.2.*
 django_mobile==0.7.0
 djangorestframework @ https://github.com/encode/django-rest-framework/archive/3.11.1.tar.gz
 djangorestframework_simplejwt==3.3.0
